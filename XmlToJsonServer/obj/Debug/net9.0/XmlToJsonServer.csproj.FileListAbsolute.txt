@@ -1,0 +1,14 @@
+D:\ornekler\Projects\XmlToJsonServer\bin\Debug\net9.0\XmlToJsonServer.exe
+D:\ornekler\Projects\XmlToJsonServer\bin\Debug\net9.0\XmlToJsonServer.deps.json
+D:\ornekler\Projects\XmlToJsonServer\bin\Debug\net9.0\XmlToJsonServer.runtimeconfig.json
+D:\ornekler\Projects\XmlToJsonServer\bin\Debug\net9.0\XmlToJsonServer.dll
+D:\ornekler\Projects\XmlToJsonServer\bin\Debug\net9.0\XmlToJsonServer.pdb
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.AssemblyInfoInputs.cache
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.AssemblyInfo.cs
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.csproj.CoreCompileInputs.cache
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.dll
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\refint\XmlToJsonServer.dll
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.pdb
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\XmlToJsonServer.genruntimeconfig.cache
+D:\ornekler\Projects\XmlToJsonServer\obj\Debug\net9.0\ref\XmlToJsonServer.dll

@@ -1,0 +1,14 @@
+D:\ornekler\Projects\FileProcessor\bin\Debug\net9.0\FileProcessor.exe
+D:\ornekler\Projects\FileProcessor\bin\Debug\net9.0\FileProcessor.deps.json
+D:\ornekler\Projects\FileProcessor\bin\Debug\net9.0\FileProcessor.runtimeconfig.json
+D:\ornekler\Projects\FileProcessor\bin\Debug\net9.0\FileProcessor.dll
+D:\ornekler\Projects\FileProcessor\bin\Debug\net9.0\FileProcessor.pdb
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.GeneratedMSBuildEditorConfig.editorconfig
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.AssemblyInfoInputs.cache
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.AssemblyInfo.cs
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.csproj.CoreCompileInputs.cache
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.dll
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\refint\FileProcessor.dll
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.pdb
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\FileProcessor.genruntimeconfig.cache
+D:\ornekler\Projects\FileProcessor\obj\Debug\net9.0\ref\FileProcessor.dll
